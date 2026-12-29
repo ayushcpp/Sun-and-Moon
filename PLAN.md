@@ -101,7 +101,6 @@ src/
   render/shaders/          GLSL helpers; final.ts: vignette, grain, exposure, fade
   ui/ui.ts, ui.css         the sound cue, key hint, sound toggle, paused word, "Press Enter to restart"
 archive/ascii-v1.tar.gz    the first (ASCII) version
-handoff/                   notes from the multi-agent build sessions and earlier reviews
 ```
 
 ## 3. Preparing the images (`npm run assets`)
